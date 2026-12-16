@@ -1,0 +1,7 @@
+[catalog.gez]
+name = "gez"
+category = "gaming"
+
+[templates.gez]
+input_path = "gez.zon"
+output_path = "$XDG_CONFIG_HOME/gez/themes/noctalia.zon"
